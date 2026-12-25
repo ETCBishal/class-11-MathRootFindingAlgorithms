@@ -15,6 +15,8 @@ float dfx(float x) {
 }
 
 int main() {
+    printf("Welcome To Newton Raphson Root Finder");
+    
     float intv1;
     float intv2;
     printf("Enter the interval [1st 2nd] : ");
